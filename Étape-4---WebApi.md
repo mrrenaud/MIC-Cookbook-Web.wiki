@@ -94,5 +94,5 @@ public ActionResult<IEnumerable<Recipe>> Get()
 public ActionResult<Recipe> Get(int id) {
 ```
 Lancez à nouveau le site, et rendez-vous sur la page de SwaggerUI. Observez la documentation.
-[Précédent](https://github.com/aclerbois/MIC-Cookbook-Web/wiki/%C3%89tape-3---Vue-et-routage)
-[Suivant](https://github.com/aclerbois/MIC-Cookbook-Web/wiki/%C3%89tape-5---Area-&-Administration)
+[Précédent](https://github.com/mrrenaud/MIC-Cookbook-Web/wiki/%C3%89tape-3---Vue-et-routage)
+[Suivant](https://github.com/mrrenaud/MIC-Cookbook-Web/wiki/%C3%89tape-5---Area-&-Administration)
