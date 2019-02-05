@@ -100,4 +100,4 @@ Update-Database
 
 
 [Étape précédente](https://github.com/mrrenaud/MIC-Cookbook-Web/wiki/Étape-1---Création-du-projet-ASP.NET-Core-MVC) - 
-[Étape suivante](https://github.com/mrrenaud/MIC-Cookbook-Web/wiki/%C3%89tape-3---Vue-et-routage)
+[Étape suivante](https://github.com/mrrenaud/MIC-Cookbook-Web/wiki/Étape-3---Controller,-Vue-et-routage)
